@@ -1,0 +1,17 @@
+Advanced E-Commerce Automation Framework
+
+Tools Used:
+- Java
+- Selenium WebDriver
+- TestNG
+- Maven
+- Extent Reports
+- Page Object Model
+
+Features:
+✔ Login Automation
+✔ Add To Cart
+✔ Screenshot Capture
+✔ HTML Reporting
+✔ ChromeOptions Handling
+✔ Explicit Waits
